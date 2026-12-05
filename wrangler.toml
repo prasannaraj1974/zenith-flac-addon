@@ -1,0 +1,3 @@
+name = "zenith-flac-addon"
+compatibility_date = "2025-01-01"
+main = "worker.js"
